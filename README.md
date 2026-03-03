@@ -2,8 +2,6 @@
 
 Loads 5 years of S&P 500 stock data into a SQLite database, runs SQL queries to surface top performers, trading volume, and volatility, then generates a self-contained interactive HTML dashboard.
 
-![Dashboard preview: dark-themed charts showing top performers, volume, and volatility](https://via.placeholder.com/900x400/0d1117/26a69a?text=dashboard.html)
-
 ## What it does
 
 1. **Ingests** `all_stocks_5yr.csv` (619,040 rows, 505 tickers) into a local SQLite database.
