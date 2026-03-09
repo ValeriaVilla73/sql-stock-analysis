@@ -77,7 +77,7 @@ open dashboard.html
 start dashboard.html
 ```
 
-Or simply open `dashboard.html` in any browser directly.
+Or just open `dashboard.html` in any browser directly.
 
 ## Sample output
 
@@ -104,3 +104,9 @@ ticker  avg_intraday_range_pct
 
 Done! Open dashboard.html in your browser.
 ```
+
+## Screenshots
+![Dashboard 1](sql_stock_screenshot_1.png)
+![Dashboard 2](sql_stock_screenshot_2.png)
+![Dashboard 3](sql_stock_screenshot_3.png)
+![Dashboard 4](sql_stock_screenshot_4.png)
